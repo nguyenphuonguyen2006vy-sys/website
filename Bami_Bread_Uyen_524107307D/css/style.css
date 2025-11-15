@@ -1,0 +1,21 @@
+body { 
+    background-color: #fff8e1; 
+    font-family: Arial; 
+}
+.bg-brown {
+     background: #df913e;
+}
+.banner { 
+    background: url("ảnh banner.jpg") center/cover; 
+    height: 170px; 
+    position: relative; 
+}
+.banner .overlay { 
+    background: rgba(0,0,0,0.5); 
+    height: 100%; display:flex; 
+    justify-content:center; 
+    align-items:center; 
+}
+.text-brown { 
+    color: #7b3f00;
+}
